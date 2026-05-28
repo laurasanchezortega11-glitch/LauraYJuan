@@ -1,1 +1,7 @@
-Hola mundo de Laura
+Hola mundo de Laura, Aca hacemos un cambio
+
+git init -> Para iniciarlizar el git (Creando tu repositorio en local)
+
+git add .  -> LLevar los cambios a un estado trakeado
+git commit -m "MENSAJE"  -> comando para hacer un commit
+
