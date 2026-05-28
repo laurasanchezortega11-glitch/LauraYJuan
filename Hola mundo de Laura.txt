@@ -2,6 +2,9 @@ Hola mundo de Laura, Aca hacemos un cambio
 
 git init -> Para iniciarlizar el git (Creando tu repositorio en local)
 
-git add .  -> LLevar los cambios a un estado trakeado
+git add .  -> LLevar los cambios a un estado trakeado (git add "nombre del archivo")
 git commit -m "MENSAJE"  -> comando para hacer un commit
 
+git checkout -b "Nombre_Rama" -> Crear y cambiar de rama automaticamente 
+
+git checkout "Nombre_Rama" -> Para moverse de rama
